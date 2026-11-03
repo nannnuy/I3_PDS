@@ -18,3 +18,5 @@ for value in (name, age, major, gpa, is_scholar):
     print(repr(value), "->", type(value).__name__)
 
 # c. Re-assign age = "20" and print type(age) again. What does this tell you about dynamic typing?
+age = "20"
+print(type(age).__name__)
