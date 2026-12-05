@@ -22,7 +22,6 @@ print("Feb 2024:", day_in_month(2, 2024), "| Feb 2026:", day_in_month(2, 2026),
        "| Apr:", day_in_month(4, 2026), "| month 13:", day_in_month(13, 2026))
 
 # (d) Count the leap years from 2000 to 2100 (both included) with a loop.
-
 count = 0
 for i in range(2000, 2101):
     if is_leap(i):
